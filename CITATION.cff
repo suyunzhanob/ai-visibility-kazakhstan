@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "What ChatGPT and Gemini recommend to parents in Kazakhstan: open data"
+authors:
+  - family-names: Suyunzhanov
+    given-names: Alisher
+    affiliation: "AI GeoBot (ai-geobot.com), Kazakhstan"
+date-released: 2026-12-08
+license: CC-BY-4.0
+url: "https://ai-geobot.com"
+repository-code: "https://github.com/suyunzhanob/ai-visibility-kazakhstan"
+keywords:
+  - AI visibility
+  - generative engine optimization
+  - ChatGPT
+  - Gemini
+  - Kazakhstan
+  - e-commerce
